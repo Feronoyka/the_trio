@@ -347,7 +347,10 @@ export const elenaVinogradov = async () => {
 
     blink();
 
-    master.add(appearanceTl).add(hairPhysicsTl, '<0.2').add(dotEyesAppearingTl);
+    master
+      .add(appearanceTl, 0.2)
+      .add(hairPhysicsTl, '<0.2')
+      .add(dotEyesAppearingTl);
 
     return {
       bodyCn,

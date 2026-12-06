@@ -296,7 +296,7 @@ export const akiraNakamaru = async () => {
     blink();
     lookingAround();
 
-    master.add(appearanceTl).add(hairPhysicsTl, '<0.1');
+    master.add(appearanceTl, 0.3).add(hairPhysicsTl, '<0.1');
 
     return { bodyCn, depth, resetDepth };
   } catch (error) {
