@@ -1,0 +1,11 @@
+export { default as bodySvg } from './body.svg';
+export { default as headSvg } from './head.svg';
+export { default as rightEyeSvg } from './rightEye.svg';
+export { default as rightDotSvg } from './rightDot.svg';
+export { default as leftEyeSvg } from './leftEye.svg';
+export { default as leftDotSvg } from './leftDot.svg';
+export { default as firstPartHairSvg } from './firstPartHair.svg';
+export { default as secondPartHairSvg } from './secondPartHair.svg';
+export { default as rightHandSvg } from './rightHand.svg';
+export { default as leftHandSvg } from './leftHand.svg';
+export { default as recSvg } from './rec.svg';
