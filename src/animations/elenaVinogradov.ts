@@ -10,7 +10,7 @@ import {
   rightEyeSvg,
   leftEyeSvg,
   dotEyeSvg,
-} from '../assets/characters/elenaVinogradov/index.ts';
+} from '../../public/assets/characters/elenaVinogradov/index.ts';
 import { loadSvgAsset } from '../utils/loadSvgAsset';
 import { GlowFilter } from 'pixi-filters';
 

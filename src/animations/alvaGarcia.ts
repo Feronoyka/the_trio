@@ -14,7 +14,7 @@ import {
   rightEyeSvg,
   rightHandSvg,
   secondPartHairSvg,
-} from '../assets/characters/alvaGarcia';
+} from '../../public/assets/characters/alvaGarcia';
 import { Container } from 'pixi.js';
 import { RoughEase } from 'gsap/EasePack';
 

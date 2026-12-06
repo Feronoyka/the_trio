@@ -14,7 +14,7 @@ import {
   rightEyeSvg,
   leftDotEyeSvg,
   leftEyeSvg,
-} from '../assets/characters/akiraNakamaru';
+} from '../../public/assets/characters/akiraNakamaru';
 import { Container } from 'pixi.js';
 
 export const akiraNakamaru = async () => {
