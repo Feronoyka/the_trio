@@ -384,7 +384,7 @@ export const alvaGarcia = async () => {
     blink();
     lookingAround();
 
-    master.add(appearanceTl, 1.1).add(hairPhysicsTl, '<');
+    master.add(appearanceTl).add(hairPhysicsTl, '<');
 
     return { bodyCn, depth, resetDepth };
   } catch (error) {
